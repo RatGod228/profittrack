@@ -1,0 +1,13 @@
+{
+  "install": "echo 'No install needed'",
+  "start": "node server.js",
+  "watch": {
+    "install": {
+      "include": ["^package\\.json$"]
+    },
+    "restart": {
+      "include": ["^server\\.js$", "^public\\."]
+    },
+    "throttle": 1000
+  }
+}

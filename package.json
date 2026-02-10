@@ -1,0 +1,16 @@
+{
+  "name": "profittrack",
+  "version": "1.0.0",
+  "description": "ProfitTrack - Учет закупок и продаж с отправкой email через Gmail",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "nodemailer": "^6.9.7"
+  }
+}
